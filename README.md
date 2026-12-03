@@ -8,15 +8,15 @@ This repository contains the signed Android release package only; it does not co
 
 ## Download
 
-[Download the latest FinFlow 1.4 APK for Android](./FinFlow-1.4.apk)
+[Download the latest FinFlow 1.5 APK for Android](./FinFlow-1.5.apk)
 
-- Version: `1.4` (`versionCode` 5)
+- Version: `1.5` (`versionCode` 6)
 - Package: `com.finflow.mobile`
 - Minimum Android version: Android 7.0 (API 24)
-- SHA-256: `A17853877323CE70E370E9285B13112AAD78D2953EDC891D450843ED1964280C`
+- SHA-256: `8C4E1920D97DB67483280F56B5A2C302DFDE07C0637215325EF16D0247A70D87`
 
-The checksum is also available in [`FinFlow-1.4.apk.sha256`](./FinFlow-1.4.apk.sha256).
-Previous releases [1.3](./FinFlow-1.3.apk), [1.2](./FinFlow-1.2.apk), [1.1](./FinFlow-1.1.apk), and [1.0](./FinFlow-1.0.apk) are retained here.
+The checksum is also available in [`FinFlow-1.5.apk.sha256`](./FinFlow-1.5.apk.sha256).
+Previous releases [1.4](./FinFlow-1.4.apk), [1.3](./FinFlow-1.3.apk), [1.2](./FinFlow-1.2.apk), [1.1](./FinFlow-1.1.apk), and [1.0](./FinFlow-1.0.apk) are retained here.
 
 ## Install
 
