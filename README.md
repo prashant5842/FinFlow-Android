@@ -8,15 +8,15 @@ This repository contains the signed Android release package only; it does not co
 
 ## Download
 
-[Download the latest FinFlow 1.8 APK for Android](./FinFlow-1.8.apk)
+[Download the latest FinFlow 1.9 APK for Android](./FinFlow-1.9.apk)
 
-- Version: `1.8` (`versionCode` 9)
+- Version: `1.9` (`versionCode` 10)
 - Package: `com.finflow.mobile`
 - Minimum Android version: Android 7.0 (API 24)
-- SHA-256: `03F05041D79E8BA174A092655653A9C4FD991FDFAB7A02F6E280E945D4DF9D28`
+- SHA-256: `7A39F1CC59193DE3657649853AD0039268D614200789BE972A6E2B687C530DF5`
 
-The checksum is also available in [`FinFlow-1.8.apk.sha256`](./FinFlow-1.8.apk.sha256).
-Previous releases [1.7](./FinFlow-1.7.apk), [1.6](./FinFlow-1.6.apk), [1.5](./FinFlow-1.5.apk), [1.4](./FinFlow-1.4.apk), [1.3](./FinFlow-1.3.apk), [1.2](./FinFlow-1.2.apk), [1.1](./FinFlow-1.1.apk), and [1.0](./FinFlow-1.0.apk) are retained here.
+The checksum is also available in [`FinFlow-1.9.apk.sha256`](./FinFlow-1.9.apk.sha256).
+Previous releases [1.8](./FinFlow-1.8.apk), [1.7](./FinFlow-1.7.apk), [1.6](./FinFlow-1.6.apk), [1.5](./FinFlow-1.5.apk), [1.4](./FinFlow-1.4.apk), [1.3](./FinFlow-1.3.apk), [1.2](./FinFlow-1.2.apk), [1.1](./FinFlow-1.1.apk), and [1.0](./FinFlow-1.0.apk) are retained here.
 
 ## Install
 
